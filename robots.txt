@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://plotprooftools.github.io/sitemap.xml
