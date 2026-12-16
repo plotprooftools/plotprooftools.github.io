@@ -16,6 +16,8 @@ CSV・Excel の測定データを、ブラウザだけでグラフにするツ�
 
 7種類の見本データ（すべて乱数の模擬データ）で、ファイルがなくても試せます。詳しくは [使い方](https://plotprooftools.github.io/%E4%BD%BF%E3%81%84%E6%96%B9.html) をご覧ください。
 
+紹介記事：[数十万行の測定CSVをブラウザだけでグラフ化し、Excelで「根拠の行」までたどれるツールを作った（Zenn）](https://zenn.dev/plotprooftools/articles/ae50142ba692f1)
+
 ## データの扱い
 
 - 読み込んだデータは外部に送信しません。ブラウザの中だけで処理します。
@@ -39,7 +41,7 @@ Plot large CSV / Excel data right in your browser. Nothing to install; your data
 - **Traceable Excel export** – native Excel charts that point to their cells, with source file names and row numbers.
 - **Verify every row** – the [Verify tool](https://plotprooftools.github.io/en/verify.html) recalculates every row of an exported workbook from the source files.
 
-Try it with 7 built-in samples (random, made-up data). See the [guide](https://plotprooftools.github.io/en/guide.html).
+Try it with 7 built-in samples (random, made-up data). See the [guide](https://plotprooftools.github.io/en/guide.html). Introductory article (in Japanese): [Zenn](https://zenn.dev/plotprooftools/articles/ae50142ba692f1)
 
 **Privacy** – data is processed only in your browser. On the public site, only anonymous usage counts (opened, used, saved) are recorded with GoatCounter; file names and contents are never sent.
 
